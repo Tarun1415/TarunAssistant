@@ -50,10 +50,14 @@ SCHEMA = """{
 
 # ---------- Resume file padhna ----------
 def get_resume_path():
-    # resume folder ki sabse nayi file (download ke liye bhi yahi use hoti hai)
+    # sabse nayi resume file (download ke liye bhi yahi use hoti hai)
+    # pehle resume folder me dhundho
     files = [f for f in RESUME_DIR.glob("*") if f.suffix.lower() in (".pdf", ".docx", ".txt")]
+    # nahi mili to project ke root me dhundho (sirf PDF/DOCX, taaki requirements.txt galti se na uth jaye)
     if not files:
-        raise FileNotFoundError("resume folder me PDF, DOCX ya TXT resume nahi mila")
+        files = [f for f in BASE_DIR.glob("*") if f.suffix.lower() in (".pdf", ".docx")]
+    if not files:
+        raise FileNotFoundError("resume folder ya project root me PDF/DOCX resume nahi mila")
     return max(files, key=lambda f: f.stat().st_mtime)
 
 
