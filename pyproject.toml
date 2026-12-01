@@ -1,0 +1,27 @@
+[project]
+name = "chatassistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tarun Kumar", email = "tarun.kumar.dev@rimsindia.ac.in" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.162.5",
+    "groq>=1.7.0",
+    "httpx>=0.29.0",
+    "pydantic[email]>=2.14.4",
+    "pypdf>=7.2.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+chatassistant = "chatassistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
