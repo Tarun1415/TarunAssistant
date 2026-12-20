@@ -1,95 +1,228 @@
 {
-  "name": "TARUN KUMAR",
-  "headline": null,
+  "name": "Tarun Kumar",
+  "headline": "Software Engineer | AI & Full-Stack Developer | Entrepreneur",
   "email": "tarunkumar2515@gmail.com",
   "phone": "+91 9709337924",
-  "location": "Noida sector 66, 201301",
+  "location": "Noida Sector 66, Uttar Pradesh 201301, India",
   "links": [
-    "LinkedIn Profile"
+    "https://in.linkedin.com/in/tarun-kumar-63954b190",
+    "https://gymhai.online/"
   ],
-  "summary": "I am a Software Engineer with 3+ years of experience using PHP, Laravel, JavaScript, REST API and MySQL, and I currently work on AI with Python, Django, LLMs and RAG. Skilled in building scalable applications, designing RESTful APIs, and managing code with Git. I focus on delivering high-quality, maintainable solutions.",
+  "summary": "Software Engineer and Entrepreneur with 3+ years of experience building scalable web applications and REST APIs using Laravel, PHP, Python, Django, Vue.js, JavaScript and MySQL. Currently building AI solutions with Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) and Vector Databases, and delivering healthcare ERP modules. Entrepreneur behind GymHai (gymhai.online), a fitness venture he built and runs. Strong in API design, database optimization, performance tuning and Git-based collaboration.",
   "skills": [
     "Python",
-    "Django",
-    "LLMs",
-    "RAG",
     "PHP",
-    "Laravel",
-    "MySQL",
-    "GitLab",
-    "DSA",
+    "JavaScript (ES6+)",
+    "SQL",
     "C/C++",
     "HTML",
     "CSS",
-    "JavaScript",
-    "OOPs",
-    "REST API"
+    "Vue.js",
+    "Django",
+    "Django REST Framework",
+    "Laravel",
+    "REST API Design",
+    "AJAX",
+    "jQuery",
+    "LLMs",
+    "Retrieval-Augmented Generation (RAG)",
+    "Vector Databases",
+    "Groq API",
+    "Prompt Engineering",
+    "AI Assistants",
+    "MySQL",
+    "Query Optimization",
+    "DB Indexing",
+    "Git",
+    "GitLab",
+    "Postman",
+    "Caching",
+    "Lazy Loading",
+    "Deployment (Render)",
+    "Lighthouse",
+    "Core Web Vitals",
+    "Schema Markup",
+    "Sitemap and Robots.txt",
+    "On-Page SEO",
+    "Data Structures and Algorithms (DSA)",
+    "Object-Oriented Programming (OOPs)"
   ],
+  "skill_groups": {
+    "Languages": [
+      "Python",
+      "PHP",
+      "JavaScript (ES6+)",
+      "SQL",
+      "C/C++",
+      "HTML",
+      "CSS",
+      "Vue.js"
+    ],
+    "Backend and Frameworks": [
+      "Django",
+      "Django REST Framework",
+      "Laravel",
+      "REST API Design",
+      "AJAX",
+      "jQuery"
+    ],
+    "AI and LLM": [
+      "LLMs",
+      "Retrieval-Augmented Generation (RAG)",
+      "Vector Databases",
+      "Groq API",
+      "Prompt Engineering",
+      "AI Assistants"
+    ],
+    "Database": [
+      "MySQL",
+      "Query Optimization",
+      "DB Indexing"
+    ],
+    "Tools and Practices": [
+      "Git",
+      "GitLab",
+      "Postman",
+      "Caching",
+      "Lazy Loading",
+      "Deployment (Render)"
+    ],
+    "SEO and Performance": [
+      "Lighthouse",
+      "Core Web Vitals",
+      "Schema Markup",
+      "Sitemap and Robots.txt",
+      "On-Page SEO"
+    ],
+    "Core CS": [
+      "Data Structures and Algorithms (DSA)",
+      "Object-Oriented Programming (OOPs)"
+    ]
+  },
   "experiences": [
     {
       "company": "FCS Software Solution",
       "role": "Software Engineer",
       "location": null,
-      "duration": "Jan 2026 – Present",
+      "duration": "Jan 2026 - Present",
       "highlights": [
-        "Working on AI solutions using Python and Django.",
-        "Building with Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG)."
+        "Works on the RIMS (Raipur Institute of Medical Sciences) hospital management system.",
+        "Develops and maintains the Audit, Admin, Accounts and Labs modules using Laravel REST APIs and Vue.js.",
+        "Built many operational and management reports, including OPD, IPD and Laboratory reports.",
+        "Implements role-based workflows and data-driven reporting for daily hospital operations and financial auditing.",
+        "Builds AI solutions using Python and Django with LLMs, RAG pipelines and Vector Databases."
       ]
     },
     {
-      "company": "Fincrif India Pvt Ltd, Noida (Sector 03)",
+      "company": "Fincrif India Pvt Ltd",
       "role": "Software Engineer",
-      "location": "Noida (Sector 03)",
-      "duration": "Apr 2024 – Dec 2025",
+      "location": "Noida (Sector 3)",
+      "duration": "Apr 2024 - Dec 2025",
       "highlights": [
-        "Managed end-to-end development, maintenance, and deployment of projects:",
-        "FinCrif.com – Fintech lending portal with EMI tools, NBFC integrations, partner onboarding, and scalable UI/UX modules.",
-        "LoanIndeed.com – Loan marketplace with lead management, dynamic CMS pages, and automated contact workflows.",
-        "FlexiLoanSolutions CRM – CRM with lead tracking, agent workflows, and multi-role access management.",
+        "Managed end-to-end development, maintenance and deployment of three production platforms.",
+        "FinCrif.com (https://fincrif.com/): fintech lending portal with EMI tools, NBFC integrations, partner onboarding and scalable UI modules.",
+        "LoanIndeed.com (https://loanindeed.com/): loan marketplace with lead management, dynamic CMS pages and automated contact workflows.",
+        "FlexiLoanSolutions CRM (http://flexiloansolutions.com/): CRM with lead tracking, agent workflows and multi-role access management.",
         "Built and maintained full-stack applications using PHP, Laravel, MySQL, JavaScript, jQuery, REST APIs, AJAX, Git and Python automation scripts.",
-        "Developed new modules, optimized MySQL queries, improved UI/UX, and resolved production-level issues to ensure reliable performance.",
-        "Improved system performance through caching, DB indexing, lazy loading, asset optimization, and controller-level enhancements.",
-        "Worked extensively on SEO & performance optimization — including Lighthouse improvements, sitemap & robots.txt setup, schema markup, on-page SEO, Core Web Vitals, image optimization, meta tags, and page speed enhancements to achieve better ranking and faster load times."
+        "Developed new modules, optimized MySQL queries and resolved production issues.",
+        "Improved performance through caching, database indexing, lazy loading, asset optimization and controller-level enhancements.",
+        "Led SEO and performance work: Lighthouse improvements, sitemap and robots.txt setup, schema markup, on-page SEO, Core Web Vitals, image optimization and meta tags, for better ranking and faster load times."
       ]
     },
     {
       "company": "Hestabit Technology Pvt. Ltd.",
       "role": "Software Engineer",
       "location": null,
-      "duration": "Nov 2022 – May 2023",
+      "duration": "Nov 2022 - May 2023",
       "highlights": [
-        "Developed a web platform Saviours of Stray Pet to provide medical care and support for sick and injured stray animals.",
-        "Built user-friendly interfaces for donations, pet rescue requests, and volunteer registrations.",
-        "Designed and optimized backend services for managing user data, pet records, and rescue operations.",
-        "Technologies Used: Laravel, PHP, MySQL, HTML, CSS, JavaScript."
+        "Developed the web platform Saviours of Stray Pet, which provides medical care and support for sick and injured stray animals.",
+        "Built interfaces for donations, pet rescue requests and volunteer registrations.",
+        "Designed and optimized backend services for user data, pet records and rescue operations.",
+        "Technologies: Laravel, PHP, MySQL, HTML, CSS, JavaScript."
       ]
     }
   ],
   "education": [
     {
       "degree": "B.Tech in Computer Science and Engineering",
-      "institute": "Dr. A.P.J Abdul Kalam Technical University, Lucknow, UP",
-      "duration": "Jun 2018 – Jul 2022",
-      "score": "8.34 / 10 – FIRST DIV WITH DISTINCTION"
+      "institute": "Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow, Uttar Pradesh",
+      "duration": "Jun 2018 - Jul 2022",
+      "score": "CGPA 8.34 / 10, First Division with Distinction"
+    }
+  ],
+  "entrepreneurship": [
+    {
+      "name": "GymHai",
+      "role": "Entrepreneur and Developer",
+      "url": "https://gymhai.online/",
+      "duration": "Present",
+      "description": "Tarun's own fitness venture with its own website. He owns and runs it and handles planning, development, deployment and maintenance himself. It does not use AI."
     }
   ],
   "projects": [
     {
+      "name": "GymHai",
+      "description": "Own fitness venture website, built, deployed and maintained end to end as an independent project. It does not use AI.",
+      "tech": [],
+      "url": "https://gymhai.online/"
+    },
+    {
+      "name": "The Royal Tastes",
+      "description": "Restaurant ordering platform. Customers scan a QR code on their table to view the menu and order digitally. Django REST APIs with a Vue.js frontend for menu, cart and order management.",
+      "tech": [
+        "Django REST API",
+        "Vue.js",
+        "QR code"
+      ],
+      "url": "https://theroyaltastes.free.je/"
+    },
+    {
+      "name": "ShortlistAI",
+      "description": "Smart hiring assistant (tagline: Find your best candidates, fast). The user pastes a job description and adds resumes, and gets a ranked shortlist with the reasons behind every score. A Groq-hosted LLM scores each candidate.",
+      "tech": [
+        "Python",
+        "LLM",
+        "Groq"
+      ],
+      "url": "https://shortlistai-3ic6.onrender.com/"
+    },
+    {
+      "name": "Tarun Assistant",
+      "description": "Tarun's own personal AI assistant web application with LLM integration for conversational question answering. Hosted on Render.",
+      "tech": [
+        "Python",
+        "LLM",
+        "Groq"
+      ],
+      "url": "https://tarunassistant.onrender.com/"
+    }
+  ],
+  "past_projects": [
+    {
       "name": "VidyaRise.com",
-      "description": "E-learning platform for selling PDF notes with user-friendly interface, secure payment integration, and robust backend for content & user management.",
-      "tech": []
+      "description": "E-learning platform for selling PDF notes with payment integration. No longer running.",
+      "status": "closed"
     },
     {
       "name": "SavioursOfStrayPet.com",
-      "description": "Web platform providing medical care & support for sick and injured stray animals.",
-      "tech": []
+      "description": "Platform for care and support of sick and injured stray animals. No longer running.",
+      "status": "closed"
     }
   ],
   "certifications": [],
   "achievements": [
-    "GATE Exam Qualified – All India Rank 4930 (2024)",
-    "4th Place – AKTU Inter-College Hackathon: Demonstrated strong problem-solving, algorithmic thinking, and teamwork by developing an innovative coding solution in a competitive environment."
+    "GATE 2024 qualified, All India Rank 4930.",
+    "4th place, AKTU Inter-College Hackathon, for an innovative coding solution showing problem-solving, algorithmic thinking and teamwork."
   ],
-  "languages": [],
-  "total_experience": "about 3.1 years (calculated from the resume dates)"
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "total_experience": "3+ years of professional experience",
+  "notes": [
+    "GymHai does not use AI.",
+    "Tarun does not claim responsive UI/UX design as a skill. His main strength is backend, APIs and AI.",
+    "VidyaRise.com and SavioursOfStrayPet.com are closed projects and are not on his current resume.",
+    "Salary, notice period and job preferences are not mentioned. Do not guess them."
+  ]
 }
