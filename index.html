@@ -173,6 +173,7 @@ main .wrap{padding-top:28px;padding-bottom:24px}
 .mav .logo{width:32px;height:32px}
 .col{flex:1;min-width:0}
 .text{overflow-wrap:anywhere}
+.text strong{font-weight:700}
 .text p{margin:0 0 .6em}
 .text p:last-child{margin-bottom:0}
 .text ul{margin:.2em 0 .6em;padding-left:1.25em}
@@ -353,6 +354,7 @@ const CONFIG = {
   serverDown: "Could not reach the server. If the site was idle, please wait a minute and try again.",
   genericError: "Something went wrong. Please try again.",
   maxSkills: 0,
+  contactOnly: ["linkedin"],   // email ke saath sirf ye links dikhenge (naam ka hissa likho)
   maxChats: 30
 };
 
@@ -459,6 +461,19 @@ function newChat(){
 }
 
 /* ===== MESSAGES ===== */
+function inline(el, text){
+  text.split("**").forEach((part, i) => {
+    if(!part) return;
+    if(i % 2){
+      const b = document.createElement("strong");
+      b.textContent = part;
+      el.appendChild(b);
+    }else{
+      el.appendChild(document.createTextNode(part));
+    }
+  });
+}
+
 function renderText(el, text){
   el.textContent = "";
   let list = null;
@@ -467,13 +482,13 @@ function renderText(el, text){
     if(/^[-•*]\s+/.test(t)){
       if(!list){ list = document.createElement("ul"); el.appendChild(list); }
       const li = document.createElement("li");
-      li.textContent = t.replace(/^[-•*]\s+/, "");
+      inline(li, t.replace(/^[-•*]\s+/, ""));
       list.appendChild(li);
     }else{
       list = null;
       if(t){
         const p = document.createElement("p");
-        p.textContent = t;
+        inline(p, t);
         el.appendChild(p);
       }
     }
@@ -645,7 +660,7 @@ function fillSidebar(p){
   (p.links || []).forEach(l => {
     const raw = typeof l === "string" ? l : (l && (l.url || l.link)) || "";
     const href = safeUrl(raw);
-    if(href) addContact(linkLabel(href), href);
+    if(href && CONFIG.contactOnly.some(k => href.toLowerCase().includes(k))) addContact(linkLabel(href), href);
   });
   $("contact").hidden = !$("contactList").children.length;
 }
