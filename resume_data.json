@@ -1,0 +1,95 @@
+{
+  "name": "TARUN KUMAR",
+  "headline": null,
+  "email": "tarunkumar2515@gmail.com",
+  "phone": "+91 9709337924",
+  "location": "Noida sector 66, 201301",
+  "links": [
+    "LinkedIn Profile"
+  ],
+  "summary": "I am a Software Engineer with 3+ years of experience using PHP, Laravel, JavaScript, REST API and MySQL, and I currently work on AI with Python, Django, LLMs and RAG. Skilled in building scalable applications, designing RESTful APIs, and managing code with Git. I focus on delivering high-quality, maintainable solutions.",
+  "skills": [
+    "Python",
+    "Django",
+    "LLMs",
+    "RAG",
+    "PHP",
+    "Laravel",
+    "MySQL",
+    "GitLab",
+    "DSA",
+    "C/C++",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "OOPs",
+    "REST API"
+  ],
+  "experiences": [
+    {
+      "company": "FCS Software Solution",
+      "role": "Software Engineer",
+      "location": null,
+      "duration": "Jan 2026 – Present",
+      "highlights": [
+        "Working on AI solutions using Python and Django.",
+        "Building with Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG)."
+      ]
+    },
+    {
+      "company": "Fincrif India Pvt Ltd, Noida (Sector 03)",
+      "role": "Software Engineer",
+      "location": "Noida (Sector 03)",
+      "duration": "Apr 2024 – Dec 2025",
+      "highlights": [
+        "Managed end-to-end development, maintenance, and deployment of projects:",
+        "FinCrif.com – Fintech lending portal with EMI tools, NBFC integrations, partner onboarding, and scalable UI/UX modules.",
+        "LoanIndeed.com – Loan marketplace with lead management, dynamic CMS pages, and automated contact workflows.",
+        "FlexiLoanSolutions CRM – CRM with lead tracking, agent workflows, and multi-role access management.",
+        "Built and maintained full-stack applications using PHP, Laravel, MySQL, JavaScript, jQuery, REST APIs, AJAX, Git and Python automation scripts.",
+        "Developed new modules, optimized MySQL queries, improved UI/UX, and resolved production-level issues to ensure reliable performance.",
+        "Improved system performance through caching, DB indexing, lazy loading, asset optimization, and controller-level enhancements.",
+        "Worked extensively on SEO & performance optimization — including Lighthouse improvements, sitemap & robots.txt setup, schema markup, on-page SEO, Core Web Vitals, image optimization, meta tags, and page speed enhancements to achieve better ranking and faster load times."
+      ]
+    },
+    {
+      "company": "Hestabit Technology Pvt. Ltd.",
+      "role": "Software Engineer",
+      "location": null,
+      "duration": "Nov 2022 – May 2023",
+      "highlights": [
+        "Developed a web platform Saviours of Stray Pet to provide medical care and support for sick and injured stray animals.",
+        "Built user-friendly interfaces for donations, pet rescue requests, and volunteer registrations.",
+        "Designed and optimized backend services for managing user data, pet records, and rescue operations.",
+        "Technologies Used: Laravel, PHP, MySQL, HTML, CSS, JavaScript."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institute": "Dr. A.P.J Abdul Kalam Technical University, Lucknow, UP",
+      "duration": "Jun 2018 – Jul 2022",
+      "score": "8.34 / 10 – FIRST DIV WITH DISTINCTION"
+    }
+  ],
+  "projects": [
+    {
+      "name": "VidyaRise.com",
+      "description": "E-learning platform for selling PDF notes with user-friendly interface, secure payment integration, and robust backend for content & user management.",
+      "tech": []
+    },
+    {
+      "name": "SavioursOfStrayPet.com",
+      "description": "Web platform providing medical care & support for sick and injured stray animals.",
+      "tech": []
+    }
+  ],
+  "certifications": [],
+  "achievements": [
+    "GATE Exam Qualified – All India Rank 4930 (2024)",
+    "4th Place – AKTU Inter-College Hackathon: Demonstrated strong problem-solving, algorithmic thinking, and teamwork by developing an innovative coding solution in a competitive environment."
+  ],
+  "languages": [],
+  "total_experience": "about 3.1 years (calculated from the resume dates)"
+}
