@@ -1,6 +1,7 @@
 {
   "name": "Tarun Kumar",
   "headline": "Software Engineer | AI & Full-Stack Developer | Entrepreneur",
+  "roles": ["Software Engineer", "AI and Full-Stack Developer", "Entrepreneur"],
   "email": "tarunkumar2515@gmail.com",
   "phone": "+91 9709337924",
   "location": "Noida Sector 66, Uttar Pradesh 201301, India",
@@ -8,7 +9,7 @@
     "https://in.linkedin.com/in/tarun-kumar-63954b190",
     "https://gymhai.online/"
   ],
-  "summary": "Software Engineer and Entrepreneur with 3+ years of experience building scalable web applications and REST APIs using Laravel, PHP, Python, Django, Vue.js, JavaScript and MySQL. Currently building AI solutions with Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) and Vector Databases, and delivering healthcare ERP modules. Entrepreneur behind GymHai (gymhai.online), a fitness venture he built and runs. Strong in API design, database optimization, performance tuning and Git-based collaboration.",
+  "summary": "Software Engineer and Entrepreneur with 3+ years of experience building scalable web applications and REST APIs using Laravel, PHP, Python, Django, Vue.js, JavaScript and MySQL. Currently works at FCS Software Solution on the RIMS hospital management system and on AI solutions built with Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) and Vector Databases. Entrepreneur behind GymHai (gymhai.online), a fitness venture he built and runs, and builds his own AI and web projects. Qualified GATE 2024 with an All India Rank of 4930. Strong in API design, database optimization, performance tuning and Git-based collaboration.",
   "skills": [
     "Python",
     "PHP",
@@ -48,56 +49,13 @@
     "Object-Oriented Programming (OOPs)"
   ],
   "skill_groups": {
-    "Languages": [
-      "Python",
-      "PHP",
-      "JavaScript (ES6+)",
-      "SQL",
-      "C/C++",
-      "HTML",
-      "CSS",
-      "Vue.js"
-    ],
-    "Backend and Frameworks": [
-      "Django",
-      "Django REST Framework",
-      "Laravel",
-      "REST API Design",
-      "AJAX",
-      "jQuery"
-    ],
-    "AI and LLM": [
-      "LLMs",
-      "Retrieval-Augmented Generation (RAG)",
-      "Vector Databases",
-      "Groq API",
-      "Prompt Engineering",
-      "AI Assistants"
-    ],
-    "Database": [
-      "MySQL",
-      "Query Optimization",
-      "DB Indexing"
-    ],
-    "Tools and Practices": [
-      "Git",
-      "GitLab",
-      "Postman",
-      "Caching",
-      "Lazy Loading",
-      "Deployment (Render)"
-    ],
-    "SEO and Performance": [
-      "Lighthouse",
-      "Core Web Vitals",
-      "Schema Markup",
-      "Sitemap and Robots.txt",
-      "On-Page SEO"
-    ],
-    "Core CS": [
-      "Data Structures and Algorithms (DSA)",
-      "Object-Oriented Programming (OOPs)"
-    ]
+    "Languages": ["Python", "PHP", "JavaScript (ES6+)", "SQL", "C/C++", "HTML", "CSS", "Vue.js"],
+    "Backend and Frameworks": ["Django", "Django REST Framework", "Laravel", "REST API Design", "AJAX", "jQuery"],
+    "AI and LLM": ["LLMs", "Retrieval-Augmented Generation (RAG)", "Vector Databases", "Groq API", "Prompt Engineering", "AI Assistants"],
+    "Database": ["MySQL", "Query Optimization", "DB Indexing"],
+    "Tools and Practices": ["Git", "GitLab", "Postman", "Caching", "Lazy Loading", "Deployment (Render)"],
+    "SEO and Performance": ["Lighthouse", "Core Web Vitals", "Schema Markup", "Sitemap and Robots.txt", "On-Page SEO"],
+    "Core CS": ["Data Structures and Algorithms (DSA)", "Object-Oriented Programming (OOPs)"]
   },
   "experiences": [
     {
@@ -105,12 +63,14 @@
       "role": "Software Engineer",
       "location": null,
       "duration": "Jan 2026 - Present",
+      "project": "RIMS (Raipur Institute of Medical Sciences), a hospital management system",
+      "tech": ["Laravel REST APIs", "Vue.js", "Python", "Django", "LLMs", "RAG", "Vector Databases"],
       "highlights": [
         "Works on the RIMS (Raipur Institute of Medical Sciences) hospital management system.",
         "Develops and maintains the Audit, Admin, Accounts and Labs modules using Laravel REST APIs and Vue.js.",
         "Built many operational and management reports, including OPD, IPD and Laboratory reports.",
         "Implements role-based workflows and data-driven reporting for daily hospital operations and financial auditing.",
-        "Builds AI solutions using Python and Django with LLMs, RAG pipelines and Vector Databases."
+        "Builds AI solutions using Python and Django with LLMs, RAG pipelines and Vector Databases (learning and applying vector search and context retrieval)."
       ]
     },
     {
@@ -118,6 +78,7 @@
       "role": "Software Engineer",
       "location": "Noida (Sector 3)",
       "duration": "Apr 2024 - Dec 2025",
+      "tech": ["PHP", "Laravel", "MySQL", "JavaScript", "jQuery", "REST APIs", "AJAX", "Git", "Python automation scripts"],
       "highlights": [
         "Managed end-to-end development, maintenance and deployment of three production platforms.",
         "FinCrif.com (https://fincrif.com/): fintech lending portal with EMI tools, NBFC integrations, partner onboarding and scalable UI modules.",
@@ -134,6 +95,7 @@
       "role": "Software Engineer",
       "location": null,
       "duration": "Nov 2022 - May 2023",
+      "tech": ["Laravel", "PHP", "MySQL", "HTML", "CSS", "JavaScript"],
       "highlights": [
         "Developed the web platform Saviours of Stray Pet, which provides medical care and support for sick and injured stray animals.",
         "Built interfaces for donations, pet rescue requests and volunteer registrations.",
@@ -150,13 +112,20 @@
       "score": "CGPA 8.34 / 10, First Division with Distinction"
     }
   ],
+  "timeline": [
+    "Jun 2018 to Jul 2022: B.Tech in Computer Science and Engineering, AKTU Lucknow",
+    "Nov 2022 to May 2023: Software Engineer, Hestabit Technology",
+    "Apr 2024 to Dec 2025: Software Engineer, Fincrif India",
+    "Jan 2026 to Present: Software Engineer, FCS Software Solution (RIMS and AI work)",
+    "Present: runs GymHai (gymhai.online) alongside his job and builds personal AI projects"
+  ],
   "entrepreneurship": [
     {
       "name": "GymHai",
       "role": "Entrepreneur and Developer",
       "url": "https://gymhai.online/",
       "duration": "Present",
-      "description": "Tarun's own fitness venture with its own website. He owns and runs it and handles planning, development, deployment and maintenance himself. It does not use AI."
+      "description": "Tarun's own fitness venture with its own website. He owns and runs it and handles planning, development, deployment and maintenance himself. It does not use AI. Details of its services and about pages are not available."
     }
   ],
   "projects": [
@@ -169,33 +138,33 @@
     {
       "name": "The Royal Tastes",
       "description": "Restaurant ordering platform. Customers scan a QR code on their table to view the menu and order digitally. Django REST APIs with a Vue.js frontend for menu, cart and order management.",
-      "tech": [
-        "Django REST API",
-        "Vue.js",
-        "QR code"
-      ],
+      "tech": ["Django REST API", "Vue.js", "QR code"],
       "url": "https://theroyaltastes.free.je/"
     },
     {
       "name": "ShortlistAI",
-      "description": "Smart hiring assistant (tagline: Find your best candidates, fast). The user pastes a job description and adds resumes, and gets a ranked shortlist with the reasons behind every score. A Groq-hosted LLM scores each candidate.",
-      "tech": [
-        "Python",
-        "LLM",
-        "Groq"
-      ],
+      "description": "Smart hiring assistant (tagline: Find your best candidates, fast). The user pastes a job description and adds resumes, and gets a ranked shortlist with the reasons behind every score. A Groq-hosted LLM scores each candidate. Built in Python and hosted on Render.",
+      "tech": ["Python", "LLM", "Groq"],
       "url": "https://shortlistai-3ic6.onrender.com/"
     },
     {
       "name": "Tarun Assistant",
-      "description": "Tarun's own personal AI assistant web application with LLM integration for conversational question answering. Hosted on Render.",
-      "tech": [
-        "Python",
-        "LLM",
-        "Groq"
-      ],
+      "description": "Tarun's own personal AI assistant web application with LLM integration for conversational question answering and task help. Hosted on Render.",
+      "tech": ["Python", "LLM", "Groq"],
       "url": "https://tarunassistant.onrender.com/"
     }
+  ],
+  "project_links": [
+    {"name": "GymHai", "type": "Own venture", "status": "live", "url": "https://gymhai.online/"},
+    {"name": "The Royal Tastes", "type": "Personal project", "status": "live", "url": "https://theroyaltastes.free.je/"},
+    {"name": "ShortlistAI", "type": "Personal project", "status": "live", "url": "https://shortlistai-3ic6.onrender.com/"},
+    {"name": "Tarun Assistant", "type": "Personal project", "status": "live", "url": "https://tarunassistant.onrender.com/"},
+    {"name": "FinCrif.com", "type": "Work project at Fincrif India", "status": "live", "url": "https://fincrif.com/"},
+    {"name": "LoanIndeed.com", "type": "Work project at Fincrif India", "status": "live", "url": "https://loanindeed.com/"},
+    {"name": "FlexiLoanSolutions CRM", "type": "Work project at Fincrif India", "status": "live", "url": "http://flexiloansolutions.com/"},
+    {"name": "RIMS hospital management system", "type": "Work project at FCS Software Solution", "status": "internal", "url": null, "note": "Hospital system for Raipur Institute of Medical Sciences. No public link is available."},
+    {"name": "VidyaRise.com", "type": "Earlier project", "status": "closed", "url": null, "note": "Closed and no longer running, so there is no working link."},
+    {"name": "SavioursOfStrayPet.com", "type": "Earlier project", "status": "closed", "url": null, "note": "Closed and no longer running, so there is no working link."}
   ],
   "past_projects": [
     {
@@ -214,15 +183,29 @@
     "GATE 2024 qualified, All India Rank 4930.",
     "4th place, AKTU Inter-College Hackathon, for an innovative coding solution showing problem-solving, algorithmic thinking and teamwork."
   ],
-  "languages": [
-    "Hindi",
-    "English"
-  ],
+  "languages": ["Hindi", "English"],
+  "chat_languages": "Hindi and English, often mixed as Hinglish. Reply in the language the person uses.",
   "total_experience": "3+ years of professional experience",
+  "faq": [
+    {"q": "Who is Tarun Kumar?", "a": "A Noida-based Software Engineer and entrepreneur working on Laravel, Vue.js, Django and AI (LLM and RAG) projects."},
+    {"q": "Where does Tarun work now?", "a": "FCS Software Solution, since January 2026, on the RIMS hospital management system and AI solutions."},
+    {"q": "What did he do on RIMS?", "a": "Audit, Admin, Accounts and Labs modules, plus many reports such as OPD, IPD and Laboratory reports, using Laravel API, Vue.js, Python and Django."},
+    {"q": "How many years of experience does he have?", "a": "More than 3 years of professional software engineering experience."},
+    {"q": "What is his main tech stack?", "a": "Laravel and PHP, Python and Django, Vue.js, JavaScript, MySQL and REST APIs, with growing AI skills (LLMs, RAG, Vector Databases)."},
+    {"q": "What AI work has he done?", "a": "ShortlistAI (hiring shortlist with a Groq LLM), Tarun Assistant (personal AI assistant) and AI features at FCS using Python, Django, LLMs and RAG."},
+    {"q": "What is GymHai?", "a": "His own fitness venture and website at https://gymhai.online/. It does not use AI."},
+    {"q": "What is his education?", "a": "B.Tech in Computer Science and Engineering from AKTU Lucknow (2018 to 2022), CGPA 8.34 / 10."},
+    {"q": "What is his GATE rank?", "a": "All India Rank 4930 in GATE 2024."},
+    {"q": "How can someone contact him?", "a": "Email tarunkumar2515@gmail.com, phone +91 9709337924, or LinkedIn at https://in.linkedin.com/in/tarun-kumar-63954b190."},
+    {"q": "Is he open to roles or projects?", "a": "This is not stated. Ask Tarun directly instead of assuming."}
+  ],
   "notes": [
     "GymHai does not use AI.",
     "Tarun does not claim responsive UI/UX design as a skill. His main strength is backend, APIs and AI.",
     "VidyaRise.com and SavioursOfStrayPet.com are closed projects and are not on his current resume.",
-    "Salary, notice period and job preferences are not mentioned. Do not guess them."
+    "Salary, notice period, current job satisfaction and job preferences are not mentioned. Do not guess them.",
+    "Whether he is open to roles or projects is not stated. Say it is not available and suggest asking Tarun directly.",
+    "When someone asks for a project's link or URL, give the full https URL from project_links. For closed or internal projects, say there is no public link and why.",
+    "Share contact details when the person has a clear reason, such as a recruiter or collaborator. A direct question like 'How can I contact him?' counts as a clear reason."
   ]
 }
