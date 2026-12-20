@@ -174,6 +174,7 @@ main .wrap{padding-top:28px;padding-bottom:24px}
 .col{flex:1;min-width:0}
 .text{overflow-wrap:anywhere}
 .text strong{font-weight:700}
+.text a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .text p{margin:0 0 .6em}
 .text p:last-child{margin-bottom:0}
 .text ul{margin:.2em 0 .6em;padding-left:1.25em}
@@ -461,15 +462,39 @@ function newChat(){
 }
 
 /* ===== MESSAGES ===== */
+// text me jo https link ho use clickable banata hai
+function plain(el, str){
+  str.split(/(https?:\/\/[^\s<>"']+)/g).forEach((seg, i) => {
+    if(!seg) return;
+    if(i % 2){
+      const m = seg.match(/[.,;:!?)]+$/);
+      const tail = m ? m[0] : "";
+      const url = tail ? seg.slice(0, -tail.length) : seg;
+      const href = safeUrl(url);
+      if(href){
+        const a = document.createElement("a");
+        a.href = href;
+        a.textContent = url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        el.appendChild(a);
+        if(tail) el.appendChild(document.createTextNode(tail));
+        return;
+      }
+    }
+    el.appendChild(document.createTextNode(seg));
+  });
+}
+
 function inline(el, text){
   text.split("**").forEach((part, i) => {
     if(!part) return;
     if(i % 2){
       const b = document.createElement("strong");
-      b.textContent = part;
+      plain(b, part);
       el.appendChild(b);
     }else{
-      el.appendChild(document.createTextNode(part));
+      plain(el, part);
     }
   });
 }
