@@ -826,5 +826,11 @@ desktop.addEventListener("change", e => setSide(e.matches ? "open" : "closed"));
 $("toggle").onclick = () => setSide($("layout").dataset.side === "open" ? "closed" : "open");
 $("scrim").onclick = () => setSide("closed");
 </script>
+
+  <script>
+  const realStart = start;
+  start = p => realStart(p || {name: "Tarun"});  // server fail ho to bhi Tarun
+  start({name: "Tarun"});                        // turant Tarun dikhao
+</script>
 </body>
 </html>
