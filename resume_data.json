@@ -145,13 +145,13 @@
       "name": "ShortlistAI",
       "description": "Smart hiring assistant (tagline: Find your best candidates, fast). The user pastes a job description and adds resumes, and gets a ranked shortlist with the reasons behind every score. A Groq-hosted LLM scores each candidate. Built in Python and hosted on Render.",
       "tech": ["Python", "LLM", "Groq"],
-      "url": "https://shortlistai-3ic6.onrender.com/"
+      "url": "https://shortlistai-flrh.onrender.com/"
     },
     {
       "name": "Tarun Assistant",
       "description": "Tarun's own personal AI assistant web application with LLM integration for conversational question answering and task help. Hosted on Render.",
       "tech": ["Python", "LLM", "Groq"],
-      "url": "https://tarunassistant.onrender.com/"
+      "url": "https://tarunassistant-ydec.onrender.com/"
     }
   ],
   "project_links": [
